@@ -1,0 +1,2 @@
+# No dependencies — Python 3.10+ standard library only.
+# (urllib, json, os, re, sys, time, datetime)
